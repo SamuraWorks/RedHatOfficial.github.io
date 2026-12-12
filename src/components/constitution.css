@@ -30,7 +30,7 @@
 
 .constitution-eyebrow {
   margin: 0 0 var(--rh-space-md);
-  color: var(--rh-color-brand-red);
+  color: light-dark(var(--caai-green), var(--caai-gold));
   font-family: var(--rh-font-family-heading);
   font-size: var(--rh-font-size-body-text-sm);
   font-weight: var(--rh-font-weight-heading-medium);
@@ -67,8 +67,8 @@
   aspect-ratio: 1;
   place-items: center;
   border-radius: 50%;
-  background: var(--rh-color-brand-red);
-  color: var(--rh-color-white);
+  background: light-dark(var(--caai-navy), var(--caai-green));
+  color: var(--caai-white);
   font-family: var(--rh-font-family-heading);
   font-size: clamp(3rem, 8vw, 8rem);
   font-weight: var(--rh-font-weight-heading-bold, 700);
