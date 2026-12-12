@@ -8,7 +8,7 @@ export default defineConfig({
   base: '/',
   server: {
     host: true,
-    allowedHosts: ['sb-1tkrlqzmvnrx.vercel.run'],
+    allowedHosts: ['sb-1tkrlqzmvnrx.vercel.run', 'sb-3gln63xe9faj.vercel.run'],
   },
   plugins: [
     react(),

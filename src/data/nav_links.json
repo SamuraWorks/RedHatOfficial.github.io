@@ -1,7 +1,6 @@
 [
-  { "label": "Home", "href": "/", "external": false },
-  { "label": "Programme", "href": "/about.html", "external": false },
-  { "label": "Curriculum", "href": "/projects.html", "external": false },
-  { "label": "Guidelines", "href": "/stewardships.html", "external": false },
-  { "label": "Schedule", "href": "/about.html#about-history", "external": false }
+  { "label": "About CAAI", "href": "/#about-caai", "external": false },
+  { "label": "Our Work", "href": "/#our-work", "external": false },
+  { "label": "Our Values", "href": "/#values", "external": false },
+  { "label": "Safeguarding", "href": "/#safeguarding", "external": false }
 ]

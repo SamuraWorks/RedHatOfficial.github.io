@@ -17,10 +17,12 @@ layer(tokens);
 @import url("./css/grid.css") layer(grid);
 
 :root {
-  --rh-color-logo-text: light-dark(
-    var(--rh-color-gray-95),
-    var(--rh-color-white)
-  );
+  --caai-navy: #0d2857;
+  --caai-gold: #d9a318;
+  --caai-green: #28783d;
+  --caai-white: #ffffff;
+  --caai-mist: #f4f6f8;
+
   color-scheme: light;
 
   --ref-root: 18;
@@ -45,6 +47,59 @@ layer(tokens);
   --rh-border-width-lg: calc(3 * var(--u));
   --rh-border-radius-default: calc(3 * var(--u));
   --rh-border-radius-pill: calc(64 * var(--u));
+}
+
+:root[data-theme],
+html:root:not([data-theme]) {
+  --rh-color-logo-text: light-dark(var(--caai-navy), var(--caai-white));
+  --rh-color-brand-red: light-dark(var(--caai-navy), var(--caai-gold));
+  --rh-color-brand-red-dark: var(--caai-navy);
+  --rh-color-brand-red-light: var(--caai-gold);
+  --rh-color-text-primary: light-dark(var(--caai-navy), var(--caai-white));
+  --rh-color-text-secondary: light-dark(
+    color-mix(in srgb, var(--caai-navy) 76%, var(--caai-white)),
+    color-mix(in srgb, var(--caai-white) 76%, var(--caai-navy))
+  );
+  --rh-color-surface-lighter: light-dark(var(--caai-white), var(--caai-navy));
+  --rh-color-surface-lightest: light-dark(var(--caai-white), var(--caai-navy));
+  --rh-color-surface-light: light-dark(
+    var(--caai-mist),
+    color-mix(in srgb, var(--caai-navy) 84%, var(--caai-white))
+  );
+  --rh-color-surface-dark: var(--caai-navy);
+  --rh-color-surface-darkest: var(--caai-navy);
+  --rh-color-border-subtle: light-dark(
+    color-mix(in srgb, var(--caai-navy) 18%, var(--caai-white)),
+    color-mix(in srgb, var(--caai-white) 22%, var(--caai-navy))
+  );
+  --rh-color-interactive-primary-default: light-dark(
+    var(--caai-navy),
+    var(--caai-gold)
+  );
+  --rh-color-interactive-primary-hover: light-dark(
+    var(--caai-green),
+    var(--caai-gold)
+  );
+  --rh-color-interactive-primary-focus: light-dark(
+    var(--caai-navy),
+    var(--caai-gold)
+  );
+  --rh-color-interactive-primary-visited-default: light-dark(
+    var(--caai-navy),
+    var(--caai-gold)
+  );
+  --rh-color-interactive-primary-visited-hover: light-dark(
+    var(--caai-green),
+    var(--caai-gold)
+  );
+  --rh-color-interactive-secondary-default-on-light: light-dark(
+    var(--caai-white),
+    var(--caai-navy)
+  );
+  --rh-color-interactive-secondary-default-on-dark: light-dark(
+    var(--caai-white),
+    var(--caai-navy)
+  );
 }
 
 /* Mobile scales off a 440px reference, capped at 1.15x (~505px) so the phone
@@ -267,11 +322,11 @@ layer(tokens);
   }
 
   .osaipo-logo-hat {
-    fill: var(--rh-color-brand-red);
+    fill: var(--caai-gold);
   }
 
   .osaipo-logo-band {
-    fill: #000;
+    fill: var(--caai-navy);
   }
 
   /* ---- Welcome.jsx (was component-styles/Welcome.css) ---- */
@@ -369,7 +424,7 @@ layer(tokens);
       var(--rh-color-surface-lightest),
       var(--rh-color-interactive-secondary-default-on-dark)
     );
-    color: var(--rh-color-brand-red);
+    color: light-dark(var(--caai-green), var(--caai-gold));
     aspect-ratio: 1;
     inline-size: 9%;
     --rh-icon-size: 50%;
@@ -604,7 +659,7 @@ layer(tokens);
     inset-block-start: 10%;
     inline-size: 65%;
     aspect-ratio: 1;
-    background: var(--rh-color-brand-red);
+    background: light-dark(var(--caai-navy), var(--caai-green));
 
     strong {
       font-size: 15rem;
@@ -630,7 +685,7 @@ layer(tokens);
     inset-block-start: 7%;
     inline-size: 16%;
     aspect-ratio: 1;
-    background: color-mix(in srgb, var(--rh-color-brand-red) 55%, white);
+    background: var(--caai-green);
 
     strong {
       font-size: 2rem;
@@ -649,7 +704,8 @@ layer(tokens);
     inset-block-end: 25%;
     inline-size: 25%;
     aspect-ratio: 1;
-    background: color-mix(in srgb, var(--rh-color-brand-red) 55%, white);
+    background: var(--caai-gold);
+    color: var(--caai-navy);
 
     strong {
       font-size: 3.25rem;
@@ -876,8 +932,8 @@ layer(tokens);
     aspect-ratio: 1;
     inline-size: calc(50 * var(--u));
     border-radius: 50%;
-    background: var(--rh-color-brand-red);
-    color: var(--rh-color-white, #fff);
+    background: light-dark(var(--caai-navy), var(--caai-green));
+    color: var(--caai-white);
     --rh-icon-size: calc(32 * var(--u));
 
     img {
@@ -1144,16 +1200,13 @@ layer(tokens);
   }
 
   .btn-cta-primary {
-    background: var(--rh-color-brand-red);
-    color: var(--rh-color-white, #fff);
+    background: var(--caai-gold);
+    color: var(--caai-navy);
 
     &:hover,
     &:focus-visible {
-      background: light-dark(
-        var(--rh-color-brand-red-dark),
-        var(--rh-color-brand-red-light)
-      );
-      color: var(--rh-color-white, #fff);
+      background: var(--caai-navy);
+      color: var(--caai-white);
     }
   }
 
@@ -1197,11 +1250,8 @@ layer(tokens);
     inline-size: calc(56 * var(--u));
     aspect-ratio: 1;
     border-radius: 50%;
-    background: light-dark(
-      var(--rh-color-brand-red),
-      var(--rh-color-surface-dark)
-    );
-    color: light-dark(white, var(--rh-color-brand-red));
+    background: light-dark(var(--caai-navy), var(--caai-navy));
+    color: light-dark(var(--caai-white), var(--caai-gold));
     flex-shrink: 0;
     --rh-icon-size: calc(28 * var(--u));
   }
@@ -1374,7 +1424,7 @@ layer(tokens);
   }
 
   .about-principle {
-    --bubble-color: var(--rh-color-brand-red);
+    --bubble-color: light-dark(var(--caai-navy), var(--caai-green));
     position: relative;
     display: flex;
     align-items: center;
@@ -1394,11 +1444,17 @@ layer(tokens);
   }
 
   .about-principle:nth-child(2) {
-    --bubble-color: color-mix(in srgb, var(--rh-color-brand-red) 75%, white);
+    --bubble-color: var(--caai-gold);
+
+    h3,
+    .about-principle-lead,
+    .about-principle-description {
+      color: var(--caai-navy);
+    }
   }
 
   .about-principle:nth-child(3) {
-    --bubble-color: color-mix(in srgb, var(--rh-color-brand-red) 55%, white);
+    --bubble-color: light-dark(var(--caai-green), var(--caai-navy));
   }
 
   .about-principle:hover,
@@ -1515,7 +1571,7 @@ layer(tokens);
   }
 
   .about-tag rh-icon {
-    color: var(--rh-color-brand-red);
+    color: var(--caai-gold);
   }
 
   /* ---- about.jsx page ---- */

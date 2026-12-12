@@ -1,0 +1,310 @@
+.constitution-page {
+  color: var(--rh-color-text-primary);
+}
+
+.constitution-hero {
+  position: relative;
+  display: flex;
+  min-height: min(46rem, 76vw);
+  align-items: center;
+  overflow: hidden;
+  padding: clamp(3rem, 10vw, 9rem);
+  isolation: isolate;
+}
+
+.constitution-hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 5% auto auto -18%;
+  width: min(75vw, 76rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: light-dark(var(--rh-color-surface-light), var(--rh-color-surface-dark));
+  content: '';
+}
+
+.constitution-hero-copy {
+  z-index: 1;
+  width: min(46rem, 68%);
+}
+
+.constitution-eyebrow {
+  margin: 0 0 var(--rh-space-md);
+  color: light-dark(var(--caai-green), var(--caai-gold));
+  font-family: var(--rh-font-family-heading);
+  font-size: var(--rh-font-size-body-text-sm);
+  font-weight: var(--rh-font-weight-heading-medium);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.constitution-hero h1 {
+  max-width: 11ch;
+  margin-block-end: var(--rh-space-xl);
+  font-size: clamp(3rem, 7vw, 7rem);
+  text-wrap: balance;
+}
+
+.constitution-deck {
+  max-width: 38rem;
+  color: var(--rh-color-text-secondary);
+  font-size: clamp(1.1rem, 1.7vw, 1.5rem);
+  line-height: 1.5;
+}
+
+.constitution-motto {
+  margin-block: var(--rh-space-2xl);
+  font-family: var(--rh-font-family-heading);
+  font-size: var(--rh-font-size-heading-sm);
+}
+
+.constitution-hero-mark {
+  position: absolute;
+  inset-inline-end: 5vw;
+  inset-block-start: 50%;
+  display: grid;
+  width: min(34vw, 29rem);
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: 50%;
+  background: light-dark(var(--caai-navy), var(--caai-green));
+  color: var(--caai-white);
+  font-family: var(--rh-font-family-heading);
+  font-size: clamp(3rem, 8vw, 8rem);
+  font-weight: var(--rh-font-weight-heading-bold, 700);
+  transform: translateY(-50%);
+}
+
+.constitution-intro,
+.constitution-toc,
+.constitution-articles,
+.constitution-signatures {
+  width: min(100% - 3rem, 76rem);
+  margin-inline: auto;
+}
+
+.constitution-intro {
+  padding-block: clamp(3rem, 8vw, 7rem);
+  border-block: 1px solid var(--rh-color-border-subtle);
+}
+
+.constitution-intro-copy {
+  max-width: 54rem;
+  margin-inline: auto;
+}
+
+.constitution-intro h2,
+.constitution-toc h2,
+.constitution-article h2,
+.constitution-signatures h2 {
+  margin-block: 0 var(--rh-space-xl);
+  font-family: var(--rh-font-family-heading);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: var(--rh-font-weight-heading-medium);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.constitution-intro-copy > p:not(.constitution-eyebrow),
+.constitution-signatures > p:not(.constitution-eyebrow) {
+  max-width: 68ch;
+  color: var(--rh-color-text-secondary);
+  line-height: 1.65;
+}
+
+.constitution-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--rh-space-xl);
+  margin-block: var(--rh-space-3xl) 0;
+}
+
+.constitution-facts div {
+  padding-block-start: var(--rh-space-md);
+  border-block-start: 2px solid var(--rh-color-brand-red);
+}
+
+.constitution-facts dt {
+  margin-block-end: var(--rh-space-sm);
+  font-family: var(--rh-font-family-heading);
+  font-weight: var(--rh-font-weight-heading-medium);
+}
+
+.constitution-facts dd {
+  margin: 0;
+  color: var(--rh-color-text-secondary);
+  line-height: 1.5;
+}
+
+.constitution-toc {
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+
+.constitution-toc ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--rh-space-3xl);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-block-start: 1px solid var(--rh-color-border-subtle);
+}
+
+.constitution-toc li {
+  padding-block: var(--rh-space-lg);
+  border-block-end: 1px solid var(--rh-color-border-subtle);
+}
+
+.constitution-toc li h3 {
+  margin: 0 0 var(--rh-space-sm);
+  font-family: var(--rh-font-family-heading);
+  font-size: var(--rh-font-size-heading-xs);
+  font-weight: var(--rh-font-weight-heading-medium);
+}
+
+.constitution-toc a {
+  display: flex;
+  min-height: 4.25rem;
+  align-items: center;
+  gap: var(--rh-space-lg);
+  color: var(--rh-color-text-primary);
+  text-decoration: none;
+}
+
+.constitution-toc a span {
+  flex: 0 0 6rem;
+  color: var(--rh-color-brand-red);
+  font-family: var(--rh-font-family-heading);
+  font-size: var(--rh-font-size-body-text-sm);
+}
+
+.constitution-toc a:hover {
+  color: var(--rh-color-brand-red);
+}
+
+.constitution-articles {
+  padding-block-end: clamp(3rem, 7vw, 6rem);
+}
+
+.constitution-article {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: var(--rh-space-2xl);
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+  border-block-start: 1px solid var(--rh-color-border-subtle);
+  scroll-margin-top: 6rem;
+}
+
+.constitution-article-index {
+  color: var(--rh-color-brand-red);
+  font-family: var(--rh-font-family-heading);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1;
+}
+
+.constitution-article-content {
+  max-width: 58rem;
+}
+
+.constitution-article h2 {
+  margin-block-end: var(--rh-space-2xl);
+  text-transform: capitalize;
+}
+
+.constitution-clause {
+  margin-block-start: var(--rh-space-xl);
+}
+
+.constitution-clause h3 {
+  margin-block-end: var(--rh-space-sm);
+  font-family: var(--rh-font-family-heading);
+  font-size: var(--rh-font-size-heading-xs);
+  font-weight: var(--rh-font-weight-heading-medium);
+}
+
+.constitution-clause p {
+  max-width: 72ch;
+  margin: 0;
+  color: var(--rh-color-text-secondary);
+  line-height: 1.65;
+}
+
+.constitution-signatures {
+  padding-block: clamp(3rem, 7vw, 6rem);
+  border-block-start: 1px solid var(--rh-color-border-subtle);
+}
+
+.constitution-signature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--rh-space-xl) var(--rh-space-3xl);
+  margin-block: var(--rh-space-3xl);
+}
+
+.constitution-signature-grid p {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rh-space-lg);
+  margin: 0;
+  font-family: var(--rh-font-family-heading);
+}
+
+.constitution-signature-grid span {
+  min-height: 1.5rem;
+  border-block-end: 1px solid var(--rh-color-border-subtle);
+}
+
+.constitution-legal-note {
+  padding: var(--rh-space-xl);
+  border-inline-start: 3px solid var(--rh-color-brand-red);
+  background: light-dark(var(--rh-color-surface-light), var(--rh-color-surface-dark));
+  color: var(--rh-color-text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .constitution-hero {
+    min-height: 35rem;
+    padding: 2rem;
+  }
+
+  .constitution-hero-copy {
+    width: 100%;
+    max-width: 30rem;
+  }
+
+  .constitution-hero-mark {
+    inset-inline-end: -12vw;
+    inset-block-start: auto;
+    inset-block-end: -22vw;
+    width: 48vw;
+    font-size: 12vw;
+    transform: none;
+  }
+
+  .constitution-intro,
+  .constitution-toc,
+  .constitution-articles,
+  .constitution-signatures {
+    width: min(100% - 2rem, 76rem);
+  }
+
+  .constitution-facts,
+  .constitution-toc ol,
+  .constitution-signature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .constitution-article {
+    grid-template-columns: 3rem minmax(0, 1fr);
+    gap: var(--rh-space-md);
+  }
+
+  .constitution-article-index {
+    font-size: 2rem;
+  }
+
+  .constitution-toc a {
+    min-height: 3.5rem;
+  }
+}
