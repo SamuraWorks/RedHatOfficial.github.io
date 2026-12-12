@@ -3,19 +3,19 @@ const principles = [
     title: 'A mentored cohort',
     lead: 'Twelve meetings over six months',
     description:
-      'Each track meets in a small group with a suggested ratio of one mentor to six or fewer participants. A typical meeting lasts about 2.5 hours and includes prayer and worship, Scripture teaching, a practical activity, mentor discussion, a take-home challenge and closing prayer.',
+      'Suggested mentor ratio: 1:6. Session (2.5h): prayer/worship 15m, Scripture 30m, skills 40m, mentoring 40m, challenge/partners 15m and closing/refreshments 10m.',
   },
   {
     title: 'Growth you can practise',
     lead: 'Learning carries into daily life',
     description:
-      'Participants complete a take-home challenge after every session, reviewed at the next meeting. They self-assess at sessions 1 and 12, check in with a mentor after every fourth session, take part in service and present a personal growth plan at session 12.',
+      'Challenges are reviewed next meeting. Self-assess at sessions 1 and 12; mentor check-ins follow every fourth session. Serve in the final months and present a personal growth plan at session 12.',
   },
   {
     title: 'A shared commitment',
     lead: 'Respect, honesty and service',
     description:
-      'Participants commit to attendance, participation, respectful conversation, mentor meetings, take-home challenges and service. Before session 1, Track 1 participants under 18 need parent or guardian consent and their own assent; Track 2 participants consent for themselves. Forms cover photo permission, transport arrangements, medical information and emergency contacts.'
+      'Commit to attendance, respect, confidentiality, mentor meetings, challenges and service. Under-18s need guardian consent and their own assent; adults consent for themselves. Forms cover photos, transport, medical and emergency details.'
   },
 ]
 
@@ -27,7 +27,8 @@ function AboutWhatsNext() {
         <h1 id="h-about-whats-next">A steady rhythm. A lasting change.</h1>
         <p>
           Each meeting joins biblical teaching with practical skills, honest conversation and
-          service. Fun group activities are planned after sessions 4, 8 and 12.
+          service. Sports day with mentors follows session 4, an outing and picnic follow session 8,
+          and a graduation celebration with families follows session 12.
         </p>
       </div>
 

@@ -116,7 +116,9 @@ function ProjectFilter() {
               aria-label={`${project.name}. ${project.category}. ${project.description}`}
             >
               <span className="project-tile-name">{project.name}</span>
-              <span className="project-tile-description">{project.description}</span>
+              <span className={`project-tile-description${project.description.length > 110 ? ' project-tile-description-scroll' : ''}`}>
+                {project.description}
+              </span>
             </article>
           ))}
         </div>

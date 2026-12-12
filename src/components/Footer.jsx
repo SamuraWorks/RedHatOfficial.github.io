@@ -5,7 +5,7 @@ import '@rhds/elements/rh-footer/rh-footer-lightdom.css'
 function Footer() {
   return (
     <rh-footer-universal data-collapse="both">
-      <h2 slot="heading">CALL Academy footer</h2>
+      <span slot="heading">CALL Academy footer</span>
       <a slot="logo" href={import.meta.env.BASE_URL} aria-label="CALL Academy home">
         <svg role="img" aria-label="CALL Academy" viewBox="0 0 192 145" xmlns="http://www.w3.org/2000/svg">
           <text x="96" y="72" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="48" fontWeight="700" className="osaipo-logo-hat">CALL</text>

@@ -40,7 +40,9 @@ function StewardshipFilter() {
               aria-label={`${guideline.name}. ${guideline.description}`}
             >
               <span className="project-tile-name">{guideline.name}</span>
-              <span className="project-tile-description">{guideline.description}</span>
+              <span className={`project-tile-description${guideline.description.length > 110 ? ' project-tile-description-scroll' : ''}`}>
+                {guideline.description}
+              </span>
             </article>
           ))}
         </div>

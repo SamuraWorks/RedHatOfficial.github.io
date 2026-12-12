@@ -37,7 +37,12 @@ function AboutWhatWeDo() {
           upper-secondary completion (UNESCO IICBA), a 27% youth not-in-employment, education or
           training rate in Freetown in 2021 (Government of Sierra Leone, citing the World Bank),
           and family and substance-use pressures, including a 2024 national emergency over rising
-          drug use. These are contextual figures cited by the plan, not CALL Academy outcomes.
+          drug use. The plan also cites a 2025 survey in which 61% of adults who had heard of kush
+          knew a neighbour who used it and 49% knew a relative (Afrobarometer); a 2026 study of 400
+          Freetown users where over 60% named peer pressure as their main reason for starting and
+          about one in six began before age 18 (IGC); and 28% of children under 18 not living with
+          a biological parent nationally (Statistics Sierra Leone and ICF, 2020). These are
+          contextual figures, not CALL Academy outcomes.
         </p>
       </div>
 

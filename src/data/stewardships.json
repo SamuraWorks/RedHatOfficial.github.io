@@ -1,54 +1,15 @@
 [
-  {
-    "name": "Respect",
-    "description": "Treat everyone with dignity. Insults, bullying, mockery, discrimination and violence are not acceptable."
-  },
-  {
-    "name": "Punctuality",
-    "description": "Arrive 10 minutes early. Sessions start and end on time."
-  },
-  {
-    "name": "Participation",
-    "description": "Take part fully, listen when others speak and do not talk over anyone."
-  },
-  {
-    "name": "Confidentiality",
-    "description": "What is shared in the group stays in the group, except when safety requires a mentor to act."
-  },
-  {
-    "name": "Phones and devices",
-    "description": "Keep phones silent and out of sight during teaching, discussion and prayer."
-  },
-  {
-    "name": "Language",
-    "description": "No profanity, obscene jokes or degrading talk, in person or online."
-  },
-  {
-    "name": "Substances and weapons",
-    "description": "Alcohol, drugs, tobacco and weapons are not allowed at any CALL Academy activity."
-  },
-  {
-    "name": "Dress and conduct",
-    "description": "Dress modestly and appropriately. Keep a respectful physical distance and appropriate touch at all times."
-  },
-  {
-    "name": "Safeguarding",
-    "description": "Mentors never meet a participant under 18 alone in private. Meetings take place in groups or open-view settings. Concerns about abuse, harm or danger go to the programme lead and, where required, to a parent or guardian and relevant authorities."
-  },
-  {
-    "name": "Photos and social media",
-    "description": "Do not post photos or videos of another participant without permission. For anyone under 18, parent or guardian consent is also required."
-  },
-  {
-    "name": "Property",
-    "description": "Care for the venue and each other’s belongings."
-  },
-  {
-    "name": "Absence",
-    "description": "Tell your mentor in advance if you cannot attend. Missing three sessions without notice leads to a conversation about continuing."
-  },
-  {
-    "name": "If a rule is broken",
-    "description": "The approach is restorative: speak privately with a mentor, agree how to make things right, and involve a parent or guardian for participants under 18. Serious or repeated breaches and safeguarding concerns go to the programme lead, who may pause or end a participant’s place."
-  }
+  { "name": "Respect", "description": "Treat everyone with dignity. No insults, bullying, mockery, discrimination or violence." },
+  { "name": "Punctuality", "description": "Arrive 10 minutes early. Sessions start and end on time." },
+  { "name": "Participation", "description": "Take part fully, listen when others speak and do not talk over anyone." },
+  { "name": "Confidentiality", "description": "What is shared in the group stays in the group, except where safety requires a mentor to act." },
+  { "name": "Phones and devices", "description": "Keep phones silent and out of sight during teaching, discussion and prayer." },
+  { "name": "Language", "description": "No profanity, obscene jokes or degrading talk, in person or online." },
+  { "name": "Substances and weapons", "description": "No alcohol, drugs, tobacco or weapons at any CALL Academy activity." },
+  { "name": "Dress and conduct", "description": "Dress modestly and appropriately. Keep a respectful physical distance and appropriate touch at all times." },
+  { "name": "Safeguarding", "description": "Mentors never meet a participant under 18 alone in private. Meetings take place in groups or open-view settings. Concerns about abuse, harm or danger go to the programme lead and, where required, to a parent or guardian and relevant authorities." },
+  { "name": "Photos and social media", "description": "Do not post photos or videos of another participant without permission. For anyone under 18, parent or guardian consent is also required." },
+  { "name": "Property", "description": "Care for the venue and each other’s belongings." },
+  { "name": "Absence", "description": "Tell your mentor in advance if you cannot attend. Missing three sessions without notice leads to a conversation about continuing." },
+  { "name": "If a rule is broken", "description": "The approach is restorative: speak privately with a mentor, agree how to make things right, and involve a parent or guardian for participants under 18. Serious or repeated breaches and safeguarding concerns go to the programme lead, who may pause or end a participant’s place." }
 ]

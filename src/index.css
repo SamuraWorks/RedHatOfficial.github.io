@@ -2092,6 +2092,13 @@ layer(tokens);
     pointer-events: none;
   }
 
+  .project-tile-description-scroll {
+    align-items: flex-start;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    pointer-events: auto;
+  }
+
   .project-tile:hover .project-tile-logo,
   .project-tile:hover .project-tile-name,
   .project-tile:focus-visible .project-tile-logo,

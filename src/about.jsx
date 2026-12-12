@@ -26,6 +26,8 @@ createRoot(document.getElementById('root')).render(
             notes an earlier Thursday/Saturday inconsistency. Dates shown are illustrative only: the
             assumed 7 November 2026 start has passed. Confirm the meeting day, new start date, dates,
             venue and times, mentor team, safeguarding contact and church partner before recruitment.
+            The source also flags 26 December (Boxing Day), 2 January (after New Year) and 27 March
+            (Easter Saturday) for holiday review.
           </p>
         </div>
         <Timeline />

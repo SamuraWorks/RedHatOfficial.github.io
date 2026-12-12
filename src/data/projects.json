@@ -1,122 +1,26 @@
 [
-  {
-    "name": "Track 1 · Session 1 · Who Am I in Christ?",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: know identity comes from God, not peers or possessions. Scripture: Psalm 139:13–14. Core content/activity: explore the CALL vision, identity and worth; complete the pre-programme self-assessment and write a personal identity statement. Take-home: write three truths about yourself from Scripture."
-  },
-  {
-    "name": "Track 1 · Session 2 · Standing Firm",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: face fear and peer pressure with faith. Scripture: Joshua 1:9; Daniel 3. Core content/activity: why people give in and how to say no; role-play peer-pressure scenarios. Take-home: practise one respectful “no” this week and report back."
-  },
-  {
-    "name": "Track 1 · Session 3 · Truth and Integrity",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: choose honesty even when it costs. Scripture: Ephesians 4:25; Proverbs 10:9. Core content/activity: lies, cheating and trust; discuss a case study about an honest choice. Take-home: admit one mistake to someone you wronged."
-  },
-  {
-    "name": "Track 1 · Session 4 · From Belief to Behavior",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: build daily habits that match faith. Scripture: James 1:22. Core content/activity: habits, routines and discipline; design a weekly routine. Take-home: keep the routine for seven days. A fun group activity follows this session."
-  },
-  {
-    "name": "Track 1 · Session 5 · Time, School and Responsibility",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: work diligently at the tasks in front of you. Scripture: Colossians 3:23; Proverbs 6:6–8. Core content/activity: time management and study skills; plan a study timetable. Take-home: hand in every assignment on time for the next fortnight."
-  },
-  {
-    "name": "Track 1 · Session 6 · Honoring Family and Authority",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: show honor at home and beyond. Scripture: Exodus 20:12; Ephesians 6:1–3. Core content/activity: respect, chores and listening; write a thank-you letter to a parent or guardian. Take-home: do one household task unasked each day."
-  },
-  {
-    "name": "Track 1 · Session 7 · Teachable Hearts",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: receive correction and instruction with humility. Scripture: Proverbs 1:5; Proverbs 12:1. Core content/activity: pride versus teachability; interview an elder about a lesson learned. Take-home: ask an adult for honest feedback."
-  },
-  {
-    "name": "Track 1 · Session 8 · Wisdom for Choices",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: make wise choices about friends, media and substances. Scripture: Proverbs 13:20; Psalm 119:9–11. Core content/activity: decision-making and consequences; build a decision tree for real situations. Take-home: review who and what is influencing you. A fun group activity follows this session."
-  },
-  {
-    "name": "Track 1 · Session 9 · Skills and My Future",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: discover gifts and plan next steps. Scripture: Luke 2:52; Proverbs 22:29. Core content/activity: strengths, school, trades and goals; draw a one-year skills map. Take-home: spend one hour a week learning a new skill."
-  },
-  {
-    "name": "Track 1 · Session 10 · Servant Leadership",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: see leadership as service. Scripture: Mark 10:43–45; John 13:1–17. Core content/activity: Jesus as the model leader; plan a small act of service for the group. Take-home: serve someone quietly and tell no one."
-  },
-  {
-    "name": "Track 1 · Session 11 · Leading Myself",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: grow in self-control, emotional maturity and purity. Scripture: Proverbs 25:28; 1 Timothy 4:12. Core content/activity: anger, screens, friendships and boundaries; make a personal boundaries plan. Take-home: set and keep one boundary for a week."
-  },
-  {
-    "name": "Track 1 · Session 12 · Commissioned to Serve",
-    "category": "Track 1 (ages 15–17)",
-    "description": "Objective: present a growth plan and commit to continue. Scripture: Matthew 5:16; Isaiah 6:8. Core content/activity: review, testimonies and blessings; complete the post-programme self-assessment and growth plan. Take-home: share your plan with a mentor and a parent or guardian. A fun group activity follows."
-  },
-  {
-    "name": "Track 2 · Session 1 · The Call and My Calling",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: clarify purpose and the meaning of being called. Scripture: Ephesians 2:10; Jeremiah 29:11. Core content/activity: the CALL vision and calling versus career; complete the pre-programme self-assessment and draft a purpose statement. Take-home: write a one-page personal purpose statement."
-  },
-  {
-    "name": "Track 2 · Session 2 · Courage to Face Fear and Failure",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: move forward despite failure and uncertainty. Scripture: 2 Timothy 1:7; Joshua 1:9. Core content/activity: fear, setbacks and resilience; share a failure and what it taught you. Take-home: take one step you have been avoiding."
-  },
-  {
-    "name": "Track 2 · Session 3 · Moral Courage at Work and in Society",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: hold to integrity under pressure and temptation. Scripture: Daniel 6; Proverbs 11:3. Core content/activity: honesty, bribery, corruption and speaking up; discuss case studies from work and public life. Take-home: identify one area where you must stand firm."
-  },
-  {
-    "name": "Track 2 · Session 4 · Discipline and Execution",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: turn goals into consistent action. Scripture: Proverbs 21:5; Galatians 6:9. Core content/activity: goal setting, habits and accountability; set three 90-day goals. Take-home: report weekly progress to a prayer partner. A fun group activity follows this session."
-  },
-  {
-    "name": "Track 2 · Session 5 · Work, Money and Stewardship",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: manage work, income and resources faithfully. Scripture: Luke 16:10–11; Proverbs 6:6–11. Core content/activity: budgeting, saving, giving, work ethics and entrepreneurship basics; build a personal budget. Take-home: track every expense for two weeks."
-  },
-  {
-    "name": "Track 2 · Session 6 · Relationships, Purity and Preparing for Marriage",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: honour others and prepare for lasting commitment. Scripture: Proverbs 4:23; 1 Thessalonians 4:3–7. Core content/activity: respect, boundaries, consent and courtship; join a guided small-group discussion with married mentors. Take-home: write your relationship standards and review them with a mentor."
-  },
-  {
-    "name": "Track 2 · Session 7 · Lifelong Learning and Mentors",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: commit to continual growth with mentors. Scripture: Proverbs 27:17; Proverbs 9:9. Core content/activity: reading, skills and finding mentors; map your mentors and learning plan. Take-home: read one book or complete one course by the next session."
-  },
-  {
-    "name": "Track 2 · Session 8 · Communication and Conflict",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: speak and listen well and resolve conflict biblically. Scripture: Proverbs 15:1; Matthew 18:15. Core content/activity: listening, apology and forgiveness; practise conflict scenarios through role-play. Take-home: reconcile with one person with whom you have a strained relationship. A fun group activity follows."
-  },
-  {
-    "name": "Track 2 · Session 9 · Wisdom, Resilience and Seeking Help",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: make wise decisions and care for mind, body and spirit. Scripture: James 1:5; Psalm 34:18. Core content/activity: stress, mental health, rest and asking for help; make a personal wellbeing plan. Take-home: identify two trusted people you can talk to."
-  },
-  {
-    "name": "Track 2 · Session 10 · Servant Leadership",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: lead teams by serving them. Scripture: Mark 10:43–45; Nehemiah 2. Core content/activity: vision, delegation and humility; plan a team project using Nehemiah as the model. Take-home: lead a small-group task and gather feedback."
-  },
-  {
-    "name": "Track 2 · Session 11 · Leading a Family",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: prepare to be a faithful son, husband and father. Scripture: Ephesians 5:25; 6:4; Joshua 24:15. Core content/activity: family roles, presence, provision and discipline with love; join a panel conversation with fathers and husbands. Take-home: write a vision for the family you want to build or strengthen."
-  },
-  {
-    "name": "Track 2 · Session 12 · Community Impact and Commissioning",
-    "category": "Track 2 (ages 18–25)",
-    "description": "Objective: present a service project and growth plan and commit to continue. Scripture: Matthew 5:16; Jeremiah 29:7. Core content/activity: present service projects and testimonies; complete the post-programme self-assessment and commissioning prayer. Take-home: continue serving and meet your mentor monthly. A fun group activity follows."
-  }
+  { "name": "Track 1 · Session 1 · Who Am I in Christ?", "category": "Track 1 (ages 15–17)", "description": "Objective: know identity comes from God, not peers or possessions. Scripture: Psalm 139:13–14. Core content/activity: the CALL vision, identity and worth; complete a pre-programme self-assessment and write a personal identity statement. Take-home: write three truths about yourself from Scripture." },
+  { "name": "Track 1 · Session 2 · Standing Firm", "category": "Track 1 (ages 15–17)", "description": "Objective: face fear and peer pressure with faith. Scripture: Joshua 1:9; Daniel 3. Core content/activity: why people give in and how to say no; role-play peer-pressure scenarios. Take-home: practise one respectful “no” this week and report back." },
+  { "name": "Track 1 · Session 3 · Truth and Integrity", "category": "Track 1 (ages 15–17)", "description": "Objective: choose honesty even when it costs. Scripture: Ephesians 4:25; Proverbs 10:9. Core content/activity: lies, cheating and trust; discuss a case study about an honest choice. Take-home: admit one mistake to someone you wronged." },
+  { "name": "Track 1 · Session 4 · From Belief to Behavior", "category": "Track 1 (ages 15–17)", "description": "Objective: build daily habits that match faith. Scripture: James 1:22. Core content/activity: habits, routines and discipline; design a weekly routine. Take-home: keep it for seven days. A sports day with mentors follows." },
+  { "name": "Track 1 · Session 5 · Time, School and Responsibility", "category": "Track 1 (ages 15–17)", "description": "Objective: work diligently at the tasks in front of you. Scripture: Colossians 3:23; Proverbs 6:6–8. Core content/activity: time management and study skills; plan a study timetable. Take-home: hand in every assignment on time for the next fortnight." },
+  { "name": "Track 1 · Session 6 · Honoring Family and Authority", "category": "Track 1 (ages 15–17)", "description": "Objective: show honor at home and beyond. Scripture: Exodus 20:12; Ephesians 6:1–3. Core content/activity: respect, chores and listening; write a thank-you letter to a parent or guardian. Take-home: do one household task unasked each day." },
+  { "name": "Track 1 · Session 7 · Teachable Hearts", "category": "Track 1 (ages 15–17)", "description": "Objective: receive correction and instruction with humility. Scripture: Proverbs 1:5; Proverbs 12:1. Core content/activity: pride versus teachability; interview an elder about a lesson learned. Take-home: ask an adult for honest feedback." },
+  { "name": "Track 1 · Session 8 · Wisdom for Choices", "category": "Track 1 (ages 15–17)", "description": "Objective: make wise choices about friends, media and substances. Scripture: Proverbs 13:20; Psalm 119:9–11. Core content/activity: decision-making and consequences; build a decision tree for real situations. Take-home: review who and what is influencing you. An outing and picnic follow." },
+  { "name": "Track 1 · Session 9 · Skills and My Future", "category": "Track 1 (ages 15–17)", "description": "Objective: discover gifts and plan next steps. Scripture: Luke 2:52; Proverbs 22:29. Core content/activity: strengths, school, trades and goals; draw a one-year skills map. Take-home: spend one hour a week learning a new skill." },
+  { "name": "Track 1 · Session 10 · Servant Leadership", "category": "Track 1 (ages 15–17)", "description": "Objective: see leadership as service. Scripture: Mark 10:43–45; John 13:1–17. Core content/activity: Jesus as the model leader; plan a small act of service for the group. Take-home: serve someone quietly and tell no one." },
+  { "name": "Track 1 · Session 11 · Leading Myself", "category": "Track 1 (ages 15–17)", "description": "Objective: grow in self-control, emotional maturity and purity. Scripture: Proverbs 25:28; 1 Timothy 4:12. Core content/activity: anger, screens, friendships and boundaries; make a personal boundaries plan. Take-home: set and keep one boundary for a week." },
+  { "name": "Track 1 · Session 12 · Commissioned to Serve", "category": "Track 1 (ages 15–17)", "description": "Objective: present a growth plan and commit to continue. Scripture: Matthew 5:16; Isaiah 6:8. Core content/activity: review, testimonies and blessings; complete the post-programme self-assessment and growth plan. Take-home: share your plan with a mentor and parent or guardian. Graduation with families follows." },
+  { "name": "Track 2 · Session 1 · The Call and My Calling", "category": "Track 2 (ages 18–25)", "description": "Objective: clarify purpose and the meaning of being called. Scripture: Ephesians 2:10; Jeremiah 29:11. Core content/activity: the CALL vision and calling versus career; complete a pre-programme self-assessment and draft a purpose statement. Take-home: write a one-page personal purpose statement." },
+  { "name": "Track 2 · Session 2 · Courage to Face Fear and Failure", "category": "Track 2 (ages 18–25)", "description": "Objective: move forward despite failure and uncertainty. Scripture: 2 Timothy 1:7; Joshua 1:9. Core content/activity: fear, setbacks and resilience; share a failure and what it taught you. Take-home: take one step you have been avoiding." },
+  { "name": "Track 2 · Session 3 · Moral Courage at Work and in Society", "category": "Track 2 (ages 18–25)", "description": "Objective: hold to integrity under pressure and temptation. Scripture: Daniel 6; Proverbs 11:3. Core content/activity: honesty, bribery, corruption and speaking up; discuss cases from work and public life. Take-home: identify one area where you must stand firm." },
+  { "name": "Track 2 · Session 4 · Discipline and Execution", "category": "Track 2 (ages 18–25)", "description": "Objective: turn goals into consistent action. Scripture: Proverbs 21:5; Galatians 6:9. Core content/activity: goal setting, habits and accountability; set three 90-day goals. Take-home: report weekly progress to a prayer partner. A sports day follows." },
+  { "name": "Track 2 · Session 5 · Work, Money and Stewardship", "category": "Track 2 (ages 18–25)", "description": "Objective: manage work, income and resources faithfully. Scripture: Luke 16:10–11; Proverbs 6:6–11. Core content/activity: budgeting, saving, giving, work ethics and entrepreneurship basics; make a personal budget. Take-home: track every expense for two weeks." },
+  { "name": "Track 2 · Session 6 · Relationships, Purity and Preparing for Marriage", "category": "Track 2 (ages 18–25)", "description": "Objective: honour others and prepare for lasting commitment. Scripture: Proverbs 4:23; 1 Thessalonians 4:3–7. Core content/activity: respect, boundaries, consent and courtship; guided discussion with married mentors. Take-home: write your relationship standards and review them with a mentor." },
+  { "name": "Track 2 · Session 7 · Lifelong Learning and Mentors", "category": "Track 2 (ages 18–25)", "description": "Objective: commit to continual growth with mentors. Scripture: Proverbs 27:17; Proverbs 9:9. Core content/activity: reading, skills and finding mentors; map your mentors and learning plan. Take-home: read one book or complete one course by the next session." },
+  { "name": "Track 2 · Session 8 · Communication and Conflict", "category": "Track 2 (ages 18–25)", "description": "Objective: speak and listen well and resolve conflict biblically. Scripture: Proverbs 15:1; Matthew 18:15. Core content/activity: listening, apology and forgiveness; practise conflict role-plays. Take-home: reconcile with one person with whom you have a strained relationship. An outing and picnic follow." },
+  { "name": "Track 2 · Session 9 · Wisdom, Resilience and Seeking Help", "category": "Track 2 (ages 18–25)", "description": "Objective: make wise decisions and care for mind, body and spirit. Scripture: James 1:5; Psalm 34:18. Core content/activity: stress, mental health, rest and asking for help; make a wellbeing plan. Take-home: identify two trusted people you can talk to." },
+  { "name": "Track 2 · Session 10 · Servant Leadership", "category": "Track 2 (ages 18–25)", "description": "Objective: lead teams by serving them. Scripture: Mark 10:43–45; Nehemiah 2. Core content/activity: vision, delegation and humility; plan a team project. Take-home: lead a small-group task and gather feedback." },
+  { "name": "Track 2 · Session 11 · Leading a Family", "category": "Track 2 (ages 18–25)", "description": "Objective: prepare to be a faithful son, husband and father. Scripture: Ephesians 5:25; 6:4; Joshua 24:15. Core content/activity: family roles, presence, provision and loving discipline; join a panel with fathers and husbands. Take-home: write a family vision." },
+  { "name": "Track 2 · Session 12 · Community Impact and Commissioning", "category": "Track 2 (ages 18–25)", "description": "Objective: present a service project and growth plan and commit to continue. Scripture: Matthew 5:16; Jeremiah 29:7. Core content/activity: present service projects and testimonies; complete the post-programme self-assessment and commissioning prayer. Take-home: continue serving and meet your mentor monthly. Graduation with families follows." }
 ]
