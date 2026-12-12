@@ -1,19 +1,12 @@
 import { useEffect, useLayoutEffect, useRef } from "react";
-import projects from "../data/projects.json";
 
-const logoModules = import.meta.glob("../assets/logos/*", {
-  eager: true,
-  import: "default",
-});
-const logoUrls = Object.fromEntries(
-  Object.entries(logoModules).map(([path, url]) => [
-    path.split("/").pop(),
-    url,
-  ]),
-);
-
-const projectCards = projects.filter((project) => project.featured);
-const cards = [...projectCards, ...projectCards];
+const pillars = [
+  { name: "Courage", scripture: "Joshua 1:9", initial: "C" },
+  { name: "Action", scripture: "James 1:22", initial: "A" },
+  { name: "Learning", scripture: "Proverbs 1:5", initial: "L" },
+  { name: "Leadership", scripture: "Mark 10:43–45", initial: "L" },
+];
+const cards = [...pillars, ...pillars];
 const EASE_DURATION_MS = 500;
 const CAROUSEL_SPEED_PX_PER_SEC = 60;
 
@@ -28,7 +21,7 @@ function Projects() {
 
     const updateLoopDistance = () => {
       const firstCard = track.children[0];
-      const seamCard = track.children[projectCards.length];
+      const seamCard = track.children[pillars.length];
       if (!firstCard || !seamCard) return;
       const distance = seamCard.offsetLeft - firstCard.offsetLeft;
       if (!distance) return;
@@ -59,8 +52,7 @@ function Projects() {
 
     if ("onscrollend" in window) {
       carousel.addEventListener("scrollend", resetIfPastSeam, { passive: true });
-      return () =>
-        carousel.removeEventListener("scrollend", resetIfPastSeam);
+      return () => carousel.removeEventListener("scrollend", resetIfPastSeam);
     }
 
     let settleTimer;
@@ -126,38 +118,38 @@ function Projects() {
       aria-labelledby="h-explore-projects"
     >
       <div className="container explore-projects-intro">
-        <h1 id="h-explore-projects">Explore projects</h1>
+        <h1 id="h-explore-projects">The four pillars</h1>
         <p>
-          Explore Red Hat’s contributions to thousands of open source projects
-          across AI, cloud, Linux, automation, security, and more.
+          CALL is both an acronym and a calling: four capabilities young men build to answer the
+          call to lead with courage, action, learning and service.
         </p>
-        <a className="btn-cta btn-cta-primary" href={`${import.meta.env.BASE_URL}projects.html`}>
-          Where we build
+        <a className="btn-cta btn-cta-primary" href={`${import.meta.env.BASE_URL}about.html#call-pillars`}>
+          Explore the programme
         </a>
       </div>
 
       <div
         className="project-carousel"
         role="group"
-        aria-label="Featured open source projects"
+        aria-label="The four pillars of CALL Academy"
         ref={carouselRef}
       >
         <div className="project-carousel-track" ref={trackRef}>
-          {cards.map((project, index) => (
+          {cards.map((pillar, index) => (
             <a
               className="project-card"
-              href={project.href}
-              key={`${project.logo}-${index}`}
-              target="_blank"
-              rel="noreferrer"
-              tabIndex={index < projectCards.length ? 0 : -1}
-              aria-hidden={index >= projectCards.length}
+              href={`${import.meta.env.BASE_URL}about.html#call-pillars`}
+              key={`${pillar.name}-${index}`}
+              tabIndex={index < pillars.length ? 0 : -1}
+              aria-hidden={index >= pillars.length}
             >
-              <img
-                className="project-card-logo"
-                src={logoUrls[project.logo]}
-                alt={project.name}
-              />
+              <span className="project-card-logo">
+                <strong>{pillar.initial}</strong>
+                <br />
+                {pillar.name}
+                <br />
+                <small>{pillar.scripture}</small>
+              </span>
             </a>
           ))}
         </div>

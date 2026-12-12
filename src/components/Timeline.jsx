@@ -127,7 +127,7 @@ function MobileTimelineItem({ milestone }) {
 
 function Timeline() {
   return (
-    <div className="timeline" role="group" aria-label="Red Hat open source history timeline">
+    <div className="timeline" role="group" aria-label="CALL Academy illustrative meeting schedule">
       <div className="timeline-desktop">
         <div className="timeline-labels">
           <span className="timeline-label timeline-label-top">{timelineData.axisLabels.top}</span>

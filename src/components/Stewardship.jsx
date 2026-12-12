@@ -1,18 +1,3 @@
-import stewardshipLogos from "../data/stewardships.json";
-
-const logoModules = import.meta.glob("../assets/logos/*", {
-  eager: true,
-  import: "default",
-});
-const logoUrls = Object.fromEntries(
-  Object.entries(logoModules).map(([path, url]) => [
-    path.split("/").pop(),
-    url,
-  ]),
-);
-
-const stewardshipsWithLogos = stewardshipLogos.filter((s) => s.logo);
-
 function shuffle(list) {
   const result = [...list];
   for (let i = result.length - 1; i > 0; i--) {
@@ -22,17 +7,30 @@ function shuffle(list) {
   return result;
 }
 
-function LogoRow({ direction, logos }) {
-  const rowTiles = [...logos, ...logos];
+const academyThemes = [
+  "Courage",
+  "Action",
+  "Learning",
+  "Leadership",
+  "Mentorship",
+  "Scripture",
+  "Practical skills",
+  "Honest conversation",
+  "Service",
+  "Integrity",
+  "Family",
+  "Community",
+];
+const rowDirections = ["left", "right", "left", "right", "left"];
+
+function ThemeRow({ direction, labels }) {
+  const rowTiles = [...labels, ...labels];
   return (
     <div className={`logo-row logo-row-${direction}`}>
       <div className="logo-row-track">
-        {rowTiles.map((logo, index) => (
-          <span
-            className="logo-tile"
-            key={`${logo.name}-${direction}-${index}`}
-          >
-            <img className="logo-tile-mark" src={logoUrls[logo.logo]} alt="" />
+        {rowTiles.map((label, index) => (
+          <span className="logo-tile" key={`${label}-${direction}-${index}`}>
+            {label}
           </span>
         ))}
       </div>
@@ -40,34 +38,31 @@ function LogoRow({ direction, logos }) {
   );
 }
 
-const rowDirections = ["left", "right", "left", "right", "left"];
-
 function Stewardship() {
   const rows = rowDirections.map((direction) => ({
     direction,
-    logos: shuffle(stewardshipsWithLogos),
+    labels: shuffle(academyThemes),
   }));
 
   return (
     <section className="stewardship-container" aria-labelledby="h-stewardship">
       <div className="container stewardship-copy">
-        <h1 id="h-stewardship">Stewardship</h1>
+        <h1 id="h-stewardship">Mentorship and service</h1>
         <p>
-          We believe in shared stewardship, partnering across the open source
-          ecosystem to build resilient, secure, and sustainable technology
-          together.
+          In small, mentored groups, young men practise what they learn, support one another and
+          serve their families and community with integrity.
         </p>
         <a
           className="btn-cta btn-cta-primary"
-          href={`${import.meta.env.BASE_URL}stewardships.html`}
+          href={`${import.meta.env.BASE_URL}about.html`}
         >
-          Where we steward
+          How the programme works
         </a>
       </div>
       <div className="transparent-logo-veil">
         <div className="logo-wall" aria-hidden="true">
           {rows.map((row, index) => (
-            <LogoRow key={index} direction={row.direction} logos={row.logos} />
+            <ThemeRow key={index} direction={row.direction} labels={row.labels} />
           ))}
         </div>
       </div>

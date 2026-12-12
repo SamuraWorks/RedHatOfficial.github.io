@@ -4,28 +4,27 @@ import '@rhds/elements/rh-footer/rh-footer-lightdom.css'
 
 function Footer() {
   return (
-    <>
-     <rh-footer-universal xmlns:dc="http://purl.org/dc/elements/1.1/" data-collapse="both">
-  <ul slot="links-primary" data-analytics-region="page-footer-bottom-primary">
-    <li><a href="https://redhat.com/en/about/company" data-analytics-category="Footer|Corporate" data-analytics-text="About Red Hat">About Red Hat</a></li>
-    <li><a href="https://redhat.com/en/jobs" data-analytics-category="Footer|Corporate" data-analytics-text="Jobs">Jobs</a></li>
-    <li><a href="https://redhat.com/en/events" data-analytics-category="Footer|Corporate" data-analytics-text="Events">Events</a></li>
-    <li><a href="https://redhat.com/en/about/office-locations" data-analytics-category="Footer|Corporate" data-analytics-text="Locations">Locations</a></li>
-    <li><a href="https://redhat.com/en/contact" data-analytics-category="Footer|Corporate" data-analytics-text="Contact Red Hat">Contact Red Hat</a></li>
-    <li><a href="https://redhat.com/en/blog" data-analytics-category="Footer|Corporate" data-analytics-text="Red Hat Blog">Red Hat Blog</a></li>
-    <li><a href="https://redhat.com/en/about/our-culture/diversity-equity-inclusion" data-analytics-category="Footer|Corporate" data-analytics-text="Inclusion at Red Hat">Inclusion at Red Hat</a></li>
-    <li><a href="https://coolstuff.redhat.com/" data-analytics-category="Footer|Corporate" data-analytics-text="Cool Stuff Store">Cool Stuff Store</a></li>
-    <li><a href="https://www.redhat.com/en/summit" data-analytics-category="Footer|Corporate" data-analytics-text="Red Hat Summit">Red Hat Summit</a></li>
-  </ul>
-  <rh-footer-copyright slot="links-secondary">© 2026 Red Hat</rh-footer-copyright>
-  <ul slot="links-secondary" data-analytics-region="page-footer-bottom-secondary">
-    <li><a href="https://redhat.com/en/about/privacy-policy" data-analytics-category="Footer|Red Hat legal and privacy links" data-analytics-text="Privacy statement">Privacy statement</a></li>
-    <li><a href="https://redhat.com/en/about/terms-use" data-analytics-category="Footer|Red Hat legal and privacy links" data-analytics-text="Terms of use">Terms of use</a></li>
-    <li><a href="https://redhat.com/en/about/all-policies-guidelines" data-analytics-category="Footer|Red Hat legal and privacy links" data-analytics-text="All policies and guidelines">All policies and guidelines</a></li>
-    <li><a href="https://redhat.com/en/about/digital-accessibility" data-analytics-category="Footer|Red Hat legal and privacy links" data-analytics-text="Digital accessibility" className="active">Digital accessibility</a></li>
-  </ul>
-</rh-footer-universal>
-    </>
+    <rh-footer-universal data-collapse="both">
+      <h2 slot="heading">CALL Academy footer</h2>
+      <a slot="logo" href={import.meta.env.BASE_URL} aria-label="CALL Academy home">
+        <svg role="img" aria-label="CALL Academy" viewBox="0 0 192 145" xmlns="http://www.w3.org/2000/svg">
+          <text x="96" y="72" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="48" fontWeight="700" className="osaipo-logo-hat">CALL</text>
+          <text x="96" y="124" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="42" fontWeight="700" className="osaipo-logo-wordmark">ACADEMY</text>
+        </svg>
+      </a>
+      <ul slot="links-primary" data-analytics-region="page-footer-bottom-primary">
+        <li><a href={import.meta.env.BASE_URL}>Home</a></li>
+        <li><a href={`${import.meta.env.BASE_URL}about.html`}>Programme</a></li>
+        <li><a href={`${import.meta.env.BASE_URL}projects.html`}>Curriculum</a></li>
+        <li><a href={`${import.meta.env.BASE_URL}stewardships.html`}>Participant guidelines</a></li>
+      </ul>
+      <rh-footer-copyright slot="links-secondary">© 2026 CALL Academy</rh-footer-copyright>
+      <ul slot="links-secondary" data-analytics-region="page-footer-bottom-secondary">
+        <li><a href={`${import.meta.env.BASE_URL}about.html#about-history`}>Illustrative schedule</a></li>
+        <li><a href={`${import.meta.env.BASE_URL}stewardships.html`}>Safeguarding and consent</a></li>
+        <li><a href={`${import.meta.env.BASE_URL}projects.html`}>Curriculum tracks</a></li>
+      </ul>
+    </rh-footer-universal>
   )
 }
 

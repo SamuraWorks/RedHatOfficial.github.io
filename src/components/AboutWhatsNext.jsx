@@ -1,20 +1,21 @@
 const principles = [
   {
-    title: 'Verifiable',
-    lead: 'Build in the open',
-    description: 'Open development makes AI technologies easier to inspect, test, and evaluate',
+    title: 'A mentored cohort',
+    lead: 'Twelve meetings over six months',
+    description:
+      'Each track meets in a small group with a suggested ratio of one mentor to six or fewer participants. A typical meeting lasts about 2.5 hours and includes prayer and worship, Scripture teaching, a practical activity, mentor discussion, a take-home challenge and closing prayer.',
   },
   {
-    title: 'Adaptable',
-    lead: 'Keep your choices open',
+    title: 'Growth you can practise',
+    lead: 'Learning carries into daily life',
     description:
-      'Open technology gives organizations the freedom to evolve their stack, models, and infrastructure',
+      'Participants complete a take-home challenge after every session, reviewed at the next meeting. They self-assess at sessions 1 and 12, check in with a mentor after every fourth session, take part in service and present a personal growth plan at session 12.',
   },
   {
-    title: 'Resilient',
-    lead: 'Build together',
+    title: 'A shared commitment',
+    lead: 'Respect, honesty and service',
     description:
-      'Open standards, shared expertise, and distributed stewardship create stronger technology ecosystems',
+      'Participants commit to attendance, participation, respectful conversation, mentor meetings, take-home challenges and service. Before session 1, Track 1 participants under 18 need parent or guardian consent and their own assent; Track 2 participants consent for themselves. Forms cover photo permission, transport arrangements, medical information and emergency contacts.'
   },
 ]
 
@@ -23,11 +24,10 @@ function AboutWhatsNext() {
     <section className="about-whats-next" aria-labelledby="h-about-whats-next">
       <span className="about-whats-next-big-bubble"></span>
       <div className="container about-section-intro">
-        <h1 id="h-about-whats-next">Open source powers what&rsquo;s next in AI</h1>
+        <h1 id="h-about-whats-next">A steady rhythm. A lasting change.</h1>
         <p>
-          AI is becoming foundational infrastructure. We believe that infrastructure should
-          remain open, inspectable, and adaptable&mdash;so organizations can innovate without
-          surrendering control of the technology underneath.
+          Each meeting joins biblical teaching with practical skills, honest conversation and
+          service. Fun group activities are planned after sessions 4, 8 and 12.
         </p>
       </div>
 

@@ -24,13 +24,14 @@ createRoot(document.getElementById("root")).render(
         ></div>
 
         <div className="all-projects-intro">
-          <h1>Where we steward</h1>
-          <h2>Shaping the future of open source, together.</h2>
+          <h1>Participant guidelines</h1>
+          <h2>A safe, respectful place to grow.</h2>
           <p>
-            We invest in and work with foundations, alliances, communities, and
-            standards bodies. Through shared governance and stewardship, we keep
-            the open source ecosystem secure, responsible, sustainable, and
-            adaptable.
+            These shared expectations keep sessions focused and protect participants. Track 1
+            (ages 15–17) requires parent or guardian consent and the participant’s assent; Track 2
+            (ages 18–25) requires the participant’s consent. Consent forms are working drafts and
+            should be reviewed against local requirements. Confirm safe transport, emergency
+            contacts and the safeguarding lead before recruitment. Focus a card to read each guideline.
           </p>
         </div>
 

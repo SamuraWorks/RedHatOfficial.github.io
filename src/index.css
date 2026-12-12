@@ -340,20 +340,20 @@ layer(tokens);
   }
 
   .hero-photo-a {
-    content: url(../src/assets/images/260511_RedHatSummit_CommunityDay-914979_FullHD.jpeg);
+    content: url(../src/assets/images/call-academy-mentoring.webp);
     inset-inline-start: 50%;
     inset-block-start: 25%;
   }
 
   .hero-photo-b {
-    content: url(../src/assets/images/260514_RedHatSummit_Labs-924291_FullHD.jpeg);
+    content: url(../src/assets/images/call-academy-learning.webp);
     inset-inline-end: -2%;
     inset-block-start: -2%;
     clip-path: inset(0 7.84% 0 0);
   }
 
   .hero-photo-c {
-    content: url(../src/assets/images/260511_RedHatSummit_\ High\ Traffic\ Moments\,\ Signage\ Branding-927451_FullHD.jpeg);
+    content: url(../src/assets/images/call-academy-service.webp);
     inset-inline-end: -1%;
     inset-block-start: 54%;
     clip-path: inset(0 3.92% 0 0);
@@ -901,7 +901,7 @@ layer(tokens);
     inline-size: 50vw;
     aspect-ratio: 1;
     border-radius: 50%;
-    content: url(../src/assets/images/shutterstock_1008711622_FullHD.jpeg);
+    content: url(../src/assets/images/call-academy-community.webp);
 
     @media screen and (max-width: 768px) {
       display: none;
@@ -1273,7 +1273,7 @@ layer(tokens);
 
   .about-hero-photo-a {
     inline-size: 40%;
-    content: url(../src/assets/images/0007_RHSunnyvale-0874_FullHD.jpeg);
+    content: url(../src/assets/images/call-academy-mentoring.webp);
     inset-inline-start: 52%;
     inset-block-start: 15%;
   }

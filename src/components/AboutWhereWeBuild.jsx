@@ -3,19 +3,21 @@ import '@rhds/elements/rh-icon/rh-icon.js'
 
 const tagRows = [
   [
-    { label: 'AI & ML', icon: 'ai-model' },
-    { label: 'Cloud Native', icon: 'hybrid-cloud' },
-    { label: 'Operating Systems', icon: 'server' },
+    { label: 'Courage', icon: 'flag' },
+    { label: 'Action', icon: 'settings' },
+    { label: 'Learning', icon: 'analyze' },
+    { label: 'Leadership', icon: 'users' },
   ],
   [
-    { label: 'Automation', icon: 'automation' },
-    { label: 'Security', icon: 'security' },
-    { label: 'Hardware', icon: 'circuit' },
+    { label: 'Scripture', icon: 'analyze' },
+    { label: 'Practical skills', icon: 'settings' },
+    { label: 'Mentorship', icon: 'users' },
+    { label: 'Service', icon: 'flag' },
   ],
   [
-    { label: 'Edge', icon: 'cloud-edge' },
-    { label: 'Telco', icon: 'mobile-phone' },
-    { label: 'Automotive', icon: 'car' },
+    { label: 'Waterloo', icon: 'hybrid-cloud' },
+    { label: 'Western Area Rural District', icon: 'server' },
+    { label: 'Sierra Leone', icon: 'mobile-phone' },
   ],
 ]
 
@@ -53,7 +55,7 @@ function TagCarousel({ rowTags, reverse }) {
   return (
     <div
       className="about-tag-carousel"
-      aria-label={`Technology layers: ${rowTags.map((tag) => tag.label).join(', ')}`}
+      aria-label={`CALL Academy programme themes: ${rowTags.map((tag) => tag.label).join(', ')}`}
     >
       <ul
         className={`about-tag-track${reverse ? ' about-tag-track-reverse' : ''}`}
@@ -78,10 +80,11 @@ function AboutWhereWeBuild() {
   return (
     <section className="about-where-we-build" aria-labelledby="h-about-where-we-build">
       <div className="container about-section-intro">
-        <h1 id="h-about-where-we-build">Where we build upstream</h1>
+        <h1 id="h-about-where-we-build">Rooted in Waterloo</h1>
         <p>
-          Our portfolio spans the technology layers and industries that define the modern hybrid
-          cloud&mdash;and increasingly, the AI stack.
+          The founding pilot is planned for Waterloo, in Sierra Leone’s Western Area Rural District.
+          It brings young men together around faith, character, practical skills and the service of
+          family and community.
         </p>
       </div>
       <div className="about-tag-carousel-stack">

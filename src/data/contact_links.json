@@ -1,22 +1,20 @@
 [
   {
-    "label": "Email",
-    "href": "mailto:osaipo@redhat.com",
-    "icon": { "set": "standard", "icon": "email" }
+    "label": "Programme",
+    "href": "/about.html",
+    "external": false,
+    "icon": { "set": "ui", "icon": "users" }
   },
   {
-    "label": "Youtube",
-    "href": "https://www.youtube.com/@RedHatOpen",
-    "icon": { "set": "social", "icon": "youtube" }
+    "label": "Curriculum",
+    "href": "/projects.html",
+    "external": false,
+    "icon": { "set": "ui", "icon": "book" }
   },
   {
-    "label": "X",
-    "href": "https://x.com/redhatopen",
-    "icon": { "set": "social", "icon": "x" }
-  },
-  {
-    "label": "BlueSky",
-    "href": "https://bsky.app/profile/redhatopen.bsky.social",
-    "icon": { "set": "custom", "src": "bluesky-icon.png" }
+    "label": "Guidelines",
+    "href": "/stewardships.html",
+    "external": false,
+    "icon": { "set": "ui", "icon": "security" }
   }
 ]
