@@ -1,6 +1,6 @@
 [
-  { "label": "Preamble", "href": "/#preamble-title", "external": false },
-  { "label": "Contents", "href": "/#contents-title", "external": false },
-  { "label": "Safeguarding", "href": "/#article-12", "external": false },
-  { "label": "Signatures", "href": "/#signatures-title", "external": false }
+  { "label": "About CAAI", "href": "/#about-caai", "external": false },
+  { "label": "Our Work", "href": "/#our-work", "external": false },
+  { "label": "Our Values", "href": "/#values", "external": false },
+  { "label": "Safeguarding", "href": "/#safeguarding", "external": false }
 ]
