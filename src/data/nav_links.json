@@ -1,7 +1,6 @@
 [
-  { "label": "Home", "href": "/", "external": false },
-  { "label": "Programme", "href": "/about.html", "external": false },
-  { "label": "Curriculum", "href": "/projects.html", "external": false },
-  { "label": "Guidelines", "href": "/stewardships.html", "external": false },
-  { "label": "Schedule", "href": "/about.html#about-history", "external": false }
+  { "label": "Preamble", "href": "/#preamble-title", "external": false },
+  { "label": "Contents", "href": "/#contents-title", "external": false },
+  { "label": "Safeguarding", "href": "/#article-12", "external": false },
+  { "label": "Signatures", "href": "/#signatures-title", "external": false }
 ]
