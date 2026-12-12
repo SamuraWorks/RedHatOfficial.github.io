@@ -2,21 +2,11 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import '@rhds/elements/rh-icon/rh-icon.js'
 import projects from '../data/projects.json'
 
-const logoModules = import.meta.glob('../assets/logos/*', {
-  eager: true,
-  import: 'default',
-})
-const logoUrls = Object.fromEntries(
-  Object.entries(logoModules).map(([path, url]) => [path.split('/').pop(), url]),
-)
-
 const categories = [...new Set(projects.map((project) => project.category))]
-const categoryColors = Object.fromEntries(
-  categories.map((category, index) => [
-    category,
-    `hsl(${Math.round((index * 360) / categories.length)}deg 70% 55%)`,
-  ]),
-)
+const categoryColors = {
+  'Track 1 (ages 15–17)': 'hsl(0deg 70% 55%)',
+  'Track 2 (ages 18–25)': 'hsl(40deg 70% 55%)',
+}
 
 function ProjectFilter() {
   const [search, setSearch] = useState('')
@@ -59,7 +49,8 @@ function ProjectFilter() {
   const filteredProjects = useMemo(() => {
     const query = search.trim().toLowerCase()
     return projects.filter((project) => {
-      const matchesSearch = !query || project.name.toLowerCase().includes(query)
+      const searchableContent = `${project.name} ${project.category} ${project.description}`.toLowerCase()
+      const matchesSearch = !query || searchableContent.includes(query)
       const matchesCategory =
         selectedCategories.size === 0 || selectedCategories.has(project.category)
       return matchesSearch && matchesCategory
@@ -75,8 +66,8 @@ function ProjectFilter() {
             type="search"
             value={search}
             onChange={(event) => setSearch(event.target.value)}
-            placeholder="Search projects"
-            aria-label="Search projects"
+            placeholder="Search curriculum sessions"
+            aria-label="Search curriculum sessions"
           />
         </div>
 
@@ -88,11 +79,11 @@ function ProjectFilter() {
             onClick={() => setFilterOpen((open) => !open)}
           >
             <rh-icon set="ui" icon="filter" aria-hidden="true"></rh-icon>
-            Filter
+            Filter by track
           </button>
 
           {filterOpen && (
-            <div className="all-projects-filter-popover" role="group" aria-label="Filter by category">
+            <div className="all-projects-filter-popover" role="group" aria-label="Filter by track">
               {categories.map((category) => (
                 <label className="all-projects-filter-option" key={category}>
                   <input
@@ -114,48 +105,22 @@ function ProjectFilter() {
       </div>
 
       {filteredProjects.length === 0 ? (
-        <p className="all-projects-empty">No projects match your search.</p>
+        <p className="all-projects-empty">No sessions match your search.</p>
       ) : (
         <div className="all-projects-grid">
-          {filteredProjects.map((project) => {
-            const logoSrc = project.logo ? logoUrls[project.logo] : undefined
-            const content = logoSrc ? (
-              <img className="project-tile-logo" src={logoSrc} alt={project.name} />
-            ) : (
+          {filteredProjects.map((project) => (
+            <article
+              className="project-tile"
+              key={project.name}
+              tabIndex={0}
+              aria-label={`${project.name}. ${project.category}. ${project.description}`}
+            >
               <span className="project-tile-name">{project.name}</span>
-            )
-            const description = project.description ? (
-              <span className="project-tile-description">{project.description}</span>
-            ) : null
-
-            if (!project.href) {
-              return (
-                <div
-                  className="project-tile project-tile-disabled"
-                  key={project.name}
-                  aria-disabled="true"
-                  title={project.name}
-                >
-                  {content}
-                  {description}
-                </div>
-              )
-            }
-
-            return (
-              <a
-                className="project-tile"
-                href={project.href}
-                key={project.name}
-                target="_blank"
-                rel="noreferrer"
-                title={project.name}
-              >
-                {content}
-                {description}
-              </a>
-            )
-          })}
+              <span className={`project-tile-description${project.description.length > 110 ? ' project-tile-description-scroll' : ''}`}>
+                {project.description}
+              </span>
+            </article>
+          ))}
         </div>
       )}
     </div>

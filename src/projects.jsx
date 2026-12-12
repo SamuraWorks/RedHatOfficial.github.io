@@ -24,13 +24,12 @@ createRoot(document.getElementById("root")).render(
         ></div>
 
         <div className="all-projects-intro">
-          <h1>Where we build</h1>
-          <h2>Open source in action.</h2>
+          <h1>The CALL Academy curriculum</h1>
+          <h2>Two tracks. Four pillars. Twelve sessions each.</h2>
           <p>
-            We contribute to the upstream projects powering AI, hybrid cloud,
-            Linux, automation, security, and more. By collaborating with
-            communities, we build better technology for <a href="https://www.redhat.com/en/products">Red Hat’s product
-            portfolio</a> and the broader open source ecosystem.
+            Track 1 (ages 15–17) builds foundations in character, faith and responsibility. Track 2
+            (ages 18–25) applies leadership to work, family, church and community. Search a session
+            or filter by track; focus a card to read its objective, Scripture, activity and take-home challenge.
           </p>
         </div>
 

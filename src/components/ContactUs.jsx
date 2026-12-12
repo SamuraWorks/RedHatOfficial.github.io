@@ -22,16 +22,15 @@ function ContactUs() {
         </span>
 
       <div className="contact-content">
-        <h1 id="h-contact-us">Contact us</h1>
+        <h1 id="h-contact-us">Explore CALL Academy</h1>
         <ul className="contact-list">
           {contactLinks.map((link) => (
             <li key={`${link.label}-${link.href}`}>
               <a
                 className="contact-link"
                 data-label={link.label}
-                href={link.href}
-                target="_blank"
-                rel="noreferrer"
+                href={link.external ? link.href : `${import.meta.env.BASE_URL}${link.href.replace(/^\//, '')}`}
+                {...(link.external && { target: '_blank', rel: 'noreferrer' })}
               >
                 <span className="contact-icon-list">
                   {link.icon && link.icon.set === 'custom' ? (
